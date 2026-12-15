@@ -6,7 +6,7 @@ ch = @(tj) cosh(sgm * tj);
 C1dt = @(dt)-(1/nu)*sh(dt)/(sgm*ch(dt)+d*sh(dt)); 
 C2dt = @(dt)sgm/(sgm*ch(dt)+d*sh(dt)); 
 
-% 2-by-2 block matrices T_{l,m}, T_{d,m}, T_{r,m}
+%2-by-2 block matrices T_{l,m}, T_{d,m}, T_{r,m}
 Tl = [0 0; 0 C2dt(Twl)];
 Td = [0 C1dt(Twl); -nu*C1dt(Twl) 0];
 Tr = [C2dt(Twl) 0; 0 0];
@@ -26,5 +26,5 @@ for N = 2:Ntw
 end
 
 %our bound
-boundT = sqrt(nu*C1dt(Twl)^2+C2dt(Twl)^2)*ones(size(rhoT));
+boundT = sqrt(nu*C1dt(Twl)^2+C2dt(Twl)^2);
 end

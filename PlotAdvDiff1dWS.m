@@ -6,7 +6,7 @@
 % --------------------------------------------- %
 clc; clear; close all
 
-if isfile('AdvDiff1dWSdata2-512_nu_1e-1_c_1_kap_1e-2_L_1_hxht_2^-5_Twl_2^-1_Nit_20.mat') == 0
+if isfile('AdvDiff1dWSdata2-512_nu_1e-1_c_1_kap_1e-1_L_1_hxht_2^-5_Twl_2^-1_Nit_20.mat') == 0
   disp('Data does not exists!');
   return;
 end
@@ -30,4 +30,4 @@ xlabel('Iteration', 'interpreter', 'latex', 'FontSize', 20);
 ylabel('$L^2$ error', 'interpreter', 'latex', 'FontSize', 20);
 legend('interpreter', 'latex', 'location', 'southwest', 'FontSize', 20);
 
-%saveas(gca, 'AdvDiff1dWS_nu_1e-1_c_1_kap_1e-2_L_1_hxht_2^-5_Twl_2^-1_Nit_20_2-512', 'epsc');
+%saveas(gca, 'AdvDiff1dWS_nu_1e-1_c_1_kap_1e-1_L_1_hxht_2^-5_Twl_2^-1_Nit_20_2-512', 'epsc');

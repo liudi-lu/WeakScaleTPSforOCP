@@ -19,7 +19,7 @@ Nx = length(x) - 1;
       
 ht = hx;
 
-Twl = 2^-1; %2^-2;2^-3;2^-4;
+Twl = 2^-1; %2^-1;2^-2;2^-3;2^-4;
 Ntw = 2.^(1:1:4);
 
 A = A1d(hx, Nx-1);
@@ -93,7 +93,7 @@ for k = 1:length(Ntw)
   end
 end
 
-markers = {'*','s','+','o','x','d','p','v','h'};
+markers = {'*','s','+','o'};
 nMarkers = length(markers);
 
 figure
@@ -101,7 +101,7 @@ for k = 1:length(Ntw)
   semilogy(1:Nit, (erry(k, :)+errp(k, :))/(erry(k, 1)+errp(k, 1)), '--', 'Marker', markers{mod(k-1,length(markers))+1}, 'DisplayName', sprintf('$$N = $$ %d', Ntw(k)), 'linewidth', 2, 'MarkerSize', 15);
   hold on
 end
-semilogy(1:Nit, boundT(1).^(1:Nit), 'DisplayName', sprintf('Theo. Pred.'), 'linewidth', 2);
+semilogy(5:8, boundT.^(3:6), 'DisplayName', sprintf('Theo. Pred.'), 'linewidth', 2);
 hold off
 set(gca, 'FontSize', 15); 
 set(gca, 'linewidth', 1.5);
@@ -114,7 +114,7 @@ ylabel('$$L^2$$ error', 'interpreter', 'latex', 'FontSize', 20);
 legend('interpreter', 'latex', 'location', 'southwest', 'FontSize', 20);
 title(['Time window length = 1/', num2str(1/Twl)], 'interpreter', 'latex', 'FontSize', 20);
 
-%saveas(gca, 'HeatWS1d_nu_1e-1_L_1_hxht_2^-5_Twl_2^-1_Nit_10_Ntw_2-16', 'epsc');
+%saveas(gca, 'HeatWS1d_nu_1e-1_L_1_hxht_2^-5_Twl_2^-4_Nit_10_Ntw_2-16', 'epsc');
 
 
 figure
@@ -128,7 +128,7 @@ set(gca, 'linewidth', 1.5);
 grid on
 xlabel('$N$', 'interpreter', 'latex', 'FontSize', 20);
 xlim([2 Ntw(end)]);
-legend({'$$\rho(T^{PS}_{N,m})$$', '$$\|T^{PS}_{N,m}\|_{\infty}$$', '$$\widetilde \rho(m)$$'}, 'interpreter', 'latex', 'FontSize', 20, 'location', 'best');
+legend({'$$\rho(T^{PS}_{N,m})$$', '$$\|T^{PS}_{N,m}\|_{\infty}$$', '$$\widetilde \rho(\lambda_m)$$'}, 'interpreter', 'latex', 'FontSize', 20, 'location', 'best');
 title(['Time window length = 1/', num2str(1/Twl)], 'interpreter', 'latex', 'FontSize', 20);
 
 %saveas(gca, 'CompareThreeCurves_nu_1e-1_L_1_hxht_2^-5_Twl_2^-1_Ntw_2-16', 'epsc');

@@ -6,7 +6,7 @@ clc; clear; close all
 
 nu = 1e-1;
 c = 1;
-kap = 1e-2;
+kap = 1e-2; %1e-1;1e-2;
 
 L = 1; 
 hx = 2^-5;
