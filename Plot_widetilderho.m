@@ -1,3 +1,8 @@
+% --------------------------------------------- %
+% Script to generate the figure for 
+% \widetilde \rho w.r.t. \lambda_m for four
+% \nu and four \Delta t. Figure 4 in the paper. 
+% --------------------------------------------- %
 clc; clear; close all
 
 %Problem settings 
@@ -10,6 +15,7 @@ nu = 10^-2;
 ve = ones(Nh,1);
 Dxx = -spdiags([ve -2*ve ve], [-1 0 1], Nh, Nh); % Laplacian in x;
 dvec = eig(Dxx/hx^2);
+
 
 figure
 nuvec=[1e-1,1e-3,1e-5,1e-7];

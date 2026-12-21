@@ -1,4 +1,9 @@
 function [rhoT, normT, boundT] = Computebound(d, nu, Twl, Ntw)
+% Function to compute the spectral radius for the
+% iteration matrix at the continuous level, and
+% two different norms: infinity norm and 2-norm 
+% for a given eigenvalue d.
+
 %define quantities in the paper
 sgm = sqrt(d^2 + 1/nu); 
 sh = @(tj) sinh(sgm * tj);  

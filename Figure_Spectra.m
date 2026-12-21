@@ -1,6 +1,7 @@
 % --------------------------------------------- %
 % Script to generate the figure for the clustering
-% of the eigenvalues of the iteration matrix.  
+% of the eigenvalues of the iteration matrix.
+% Figure 5 in the paper.  
 % --------------------------------------------- %
 clc; clear; close all
                             
@@ -9,6 +10,7 @@ Nh = 2^7;
 hx = 1/Nh; 
 ht = hx;
       
+
       
 %First picture m=1, nu=1e-2.
 nu = 10^-2;
@@ -64,6 +66,8 @@ legend('$\sigma(T)$', '$\sigma(T_{10,1})$', '$\sigma(T_{50,1})$', '$\sigma(T_{10
 
 %saveas(gca, 'spectrum1', 'epsc');
                                     
+
+
 
 %Second picture m=1, nu=1e-4
 nu = 10^-4;
@@ -127,6 +131,8 @@ ylabel('$\Im z$', 'interpret','latex','fontsize',21);
 legend('$\sigma(T)$', '$\sigma(T_{10,1})$', '$\sigma(T_{50,1})$', '$\sigma(T_{100,1})$','fontsize',21,'interpreter','latex'); 
 
 %saveas(gca, 'spectrum2', 'epsc');
+
+
 
                                 
 %Third picture m=M, nu=1e-2
@@ -192,6 +198,8 @@ legend('$\sigma(T)$', '$\sigma(T_{10,M})$', '$\sigma(T_{50,M})$', '$\sigma(T_{10
 
 
 %saveas(gca, 'spectrum3', 'epsc');
+
+
 
 
 %Fourth picture m=M, nu=1e-4

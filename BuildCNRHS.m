@@ -1,5 +1,5 @@
 function F = BuildCNRHS(J, dt, N, Yhat, F0, FT)
-% Build the vector F to solve the problem MU = F. 
+% Build the vector F to solve the problem MX = F. 
 % There are two components in the vector
 % F = [F1; F2]. F1 corresponds to the right-hand
 % side of the state Y; F2 corresponds to the
@@ -20,18 +20,18 @@ function F = BuildCNRHS(J, dt, N, Yhat, F0, FT)
 % FT : vector
 %     final condition
 
-% construct F1 to solve Y
+%construct F1 to solve Y
 F1 = zeros((N+1)*(J-1), 1);
 
-% add the initial condition
+%add the initial condition
 F1(1:J-1) = F0;
 
-% construct F2 to solve Lambda
+%construct F2 to solve Lambda
 F2 = -dt*(Yhat(2:end, :) + Yhat(1:end-1, :))'/2;
 
-% add the final condition
+%add the final condition
 F2 = [F2(:); FT(:)];
 
-% concatenate F1 and F2
+%concatenate F1 and F2
 F = [F1; F2];
 end

@@ -1,6 +1,7 @@
 % --------------------------------------------- %
 % Script to generate the figure to compare two
-% norms with the spectral radius.  
+% norms with the spectral radius. Figures 2 and
+% 3 in the paper. 
 % --------------------------------------------- %
 clc; clear; close all
 
