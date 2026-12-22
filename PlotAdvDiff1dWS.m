@@ -3,11 +3,13 @@
 % scalability test for a 1D advection-diffusion 
 % OCP. If the data is not available, run the
 % script AdvDiff1dWS.m to first generate data.
+% Figure 11 in the paper.
 % --------------------------------------------- %
 clc; clear; close all
 
 if isfile('AdvDiff1dWSdata2-512_nu_1e-1_c_1_kap_1e-1_L_1_hxht_2^-5_Twl_2^-1_Nit_20.mat') == 0
   disp('Data does not exists!');
+  AdvDiff1d
   return;
 end
 

@@ -8,6 +8,7 @@ clc; clear; close all
 
 if isfile('HeatCooldata2-512_nu_1e-1_L_1_hxht_2^-7_Twl_2^-1_Nit_10.mat') == 0
   disp('Data does not exist!');
+  HeatCool
   return;
 end
 

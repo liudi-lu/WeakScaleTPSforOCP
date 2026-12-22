@@ -1,5 +1,5 @@
 function varargout = BuildCNMatrix(A, J, dt, N, nu, Ay0, Ap0, AyT, ApT, separate)
-% Build the matrix M to solve the problem MU = F,
+% Build the matrix M to solve the problem MX = F,
 % with X = [Y; P] for both heat and 
 % advection-diffusion constraints.
 % The time integration scheme is Crank-Nicolson. 

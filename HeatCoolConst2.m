@@ -3,7 +3,8 @@
 % test for the 1D heating-cooling OCP with 
 % control constraints using the strategy 2, i.e.,
 % first decompose and then semi-smooth Newtwon
-% for each local nonlinear problem.
+% for each local nonlinear problem. Figure 10
+% in the paper.
 % --------------------------------------------- %
 clc; clear; close all
 
