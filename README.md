@@ -28,7 +28,10 @@ of the eigenvalues of the iteration matrix $T_{N,m}^{\text{PS}}$ for the smalles
 `BuildCNMatrix.m`: Function to build the matrix $M$ to solve the problem $MX = F$ with 
 
 $$
-X = \begin{bmatrix}Y\\ P\end{bmatrix}
+X = \begin{bmatrix}
+Y\\ 
+P
+\end{bmatrix}
 $$ 
 
 for both heat and advection-diffusion constraints. The time integration scheme is Crank-Nicolson. There are four components in the matrix 
