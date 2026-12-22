@@ -115,7 +115,7 @@ $$
 
 
 
-We consider a box constraint for the control variable with the admissible set $U_{\text{ad}} := \left\{v\in L^2(Q):\; \ u_{\min} \leq v\leq u_{\max}\right\}$.
+We consider a box constraint for the control variable with the admissible set $U_{\text{ad}} := \{v\in L^2(Q):\; \ u_{\min} \leq v\leq u_{\max}\}$.
 
 
 `PlotHeatCoolConst4per.m`: Script to illustrate the fully discrete global solutions in the box constraint case for $N=4$. This corresponds to *Figure 9* in the paper.
